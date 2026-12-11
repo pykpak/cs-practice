@@ -18,8 +18,8 @@ def vector_report(values):
 
 def change_vector(values):
     val_copy1 = np.array(values, dtype=float).copy()
-    val_copy1[2:5] = 99
-    val_copy1[1::2] = -1
+    val_copy1[::2] = -1  
+    val_copy1[3] = 99
     return val_copy1.tolist()
 
 
