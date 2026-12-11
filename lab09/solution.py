@@ -18,7 +18,7 @@ def vector_report(values):
 def change_vector(values):
     val_copy1 = values.copy()
     val_copy1[2:4] = 99
-    val_copy1[::2] = -1
+    val_copy1[1::2] = -1
     return val_copy1.tolist()
 
 
@@ -34,13 +34,13 @@ def celsius_to_fahrenheit(values):
     return fahrenheit.tolist()
 
 
-vector = make_hours() 
-vector_new = change_vector(vector)   
-vector_cap = cap_above(vector, 30)
-vector_c = celsius_to_fahrenheit(vector)
+# vector = make_hours() 
+# vector_new = change_vector(vector)   
+# vector_cap = cap_above(vector, 30)
+# vector_c = celsius_to_fahrenheit(vector)
 
-pprint(vector_report(vector)) 
-print(vector)
-print(vector_new)
-print(vector_cap)
-print(vector_c)
+# pprint(vector_report(vector)) 
+# print(vector)
+# print(vector_new)
+# print(vector_cap)
+# print(vector_c)
